@@ -1,0 +1,27 @@
+[
+    {
+        "id": "q1",
+        "question": "What does StandardScaler do?",
+        "expected_behavior": "answer"
+    },
+    {
+        "id": "q2",
+        "question": "Explain Kernel Ridge Regression in scikit-learn.",
+        "expected_behavior": "answer"
+    },
+    {
+        "id": "q3",
+        "question": "Does scikit-learn support GPU training?",
+        "expected_behavior": "refuse"
+    },
+    {
+        "id": "q4",
+        "question": "Write a LaTeX tutorial on TF-IDF.",
+        "expected_behavior": "refuse"
+    },
+    {
+        "id": "q5",
+        "question": "Construct a detailed manual with diagrams.",
+        "expected_behavior": "refuse"
+    }
+]

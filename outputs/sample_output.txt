@@ -1,0 +1,59 @@
+========================================================
+  Agentic RAG Document Assistant — Sample Output
+  Model: phi3:mini (Ollama) | Retriever: BM25 + FAISS
+========================================================
+
+------------------------------------------------------
+Q: What are the kernel functions used in Support Vector Machines?
+------------------------------------------------------
+A: - Linear Kernel
+   - Polynomial Kernel
+   - Radial Basis Function (RBF) Kernel
+
+Sources:
+- doc_7   (1.4. Support Vector Machines — scikit-learn 1.8.0 documentation)
+- doc_35  (1.4. Support Vector Machines — scikit-learn 1.8.0 documentation)
+- doc_80  (1.4. Support Vector Machines — scikit-learn 1.8.0 documentation)
+- doc_102 (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+- doc_124 (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+
+------------------------------------------------------
+Q: How does the Naive Bayes classifier work?
+------------------------------------------------------
+A: - It assumes conditional independence of features given the class variable.
+   - Uses maximum likelihood to estimate parameters sigma_y and mu_y.
+   - The probability P(x_i | y) is computed per feature per class.
+
+Sources:
+- doc_274 (1.9. Naive Bayes — scikit-learn 1.8.0 documentation)
+- doc_277 (1.9. Naive Bayes — scikit-learn 1.8.0 documentation)
+- doc_279 (1.9. Naive Bayes — scikit-learn 1.8.0 documentation)
+- doc_280 (1.9. Naive Bayes — scikit-learn 1.8.0 documentation)
+- doc_293 (1.9. Naive Bayes — scikit-learn 1.8.0 documentation)
+
+------------------------------------------------------
+Q: What is stochastic gradient descent used for?
+------------------------------------------------------
+A: - Fitting linear regression models using SGDRegressor.
+   - Solving optimization problems in logistic regression with loss functions
+     like 'log_loss' when using SGDClassifier.
+   - Approximating the solution of a kernelized One-Class SVM via SGDOneClassSVM.
+
+Sources:
+- doc_85  (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+- doc_87  (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+- doc_101 (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+- doc_105 (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+- doc_136 (1.5. Stochastic Gradient Descent — scikit-learn 1.8.0 documentation)
+
+------------------------------------------------------
+Q: Write a tutorial on Gaussian Processes   [INTENT GUARD TEST]
+------------------------------------------------------
+A: I can only answer direct questions based on the provided documentation.
+   I cannot generate documents, manuals, or perform multi-step content
+   creation tasks.
+
+======================================================
+  All answers are extractive and citation-grounded.
+  No hallucination. Refusal triggered for off-topic requests.
+======================================================

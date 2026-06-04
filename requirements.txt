@@ -1,0 +1,10 @@
+langchain
+langgraph
+faiss-cpu
+sentence-transformers
+rank-bm25
+streamlit
+beautifulsoup4
+requests
+langchain-text-splitters
+langchain-community

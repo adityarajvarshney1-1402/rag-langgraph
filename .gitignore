@@ -1,0 +1,33 @@
+# Virtual environments
+langgraphenv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# FAISS index files (large binary)
+# Note: retrievers/faiss_index/ is kept (small, needed to run without rebuilding)
+*.index
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
